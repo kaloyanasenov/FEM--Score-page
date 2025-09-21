@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+}
+
+
+body {
+    font-family: sans-serif;
+    font-size: 1.125rem;
+}
+
+@media (min-width: 600px) {
+    body {
+        min-height: 100vh;
+        display: grid;
+        place-content: center;
+        /* centered content up */
+    }
+}
+
+.button {
+    line-height: 1;
+    padding: 1rem 2rem;
+    border: 0;
+    border-radius: 100vw;
+    cursor: pointer;
+}
+
+main {
+    max-width: 46rem;
+    display: grid;
+}
+
+@media (min-width: 600px) {
+    main {
+        grid-template-columns: 1fr 1fr;
+        border-radius: 2rem;
+        box-shadow: .5rem 1rem 3rem gray;
+        margin-inline: 1rem;
+    }
+}
+
+
+
+.results {
+    text-align: center;
+    background: HSL(241, 81%, 54%);
+    background: linear-gradient(0deg,rgba(46, 43, 233, 1) 0%, rgba(120, 87, 255, 1) 100%);
+    border-radius: 0 0 2rem 2rem;
+    color: rgba(255, 255, 255, 0.6);
+    display: grid;
+    align-content: start;
+    gap: 1.5rem;
+    padding: 3.5rem 3rem;
+}
+
+
+.results p {
+    line-height: 1.5;
+}
+
+@media (min-width:600px) {
+    .results {
+        border-radius: 2rem;
+    }
+}
+
+#circle {
+    margin-inline: auto;
+    display: grid;
+    place-items: center;
+    width: 175px;
+    height: 175px;
+    border-radius: 50%;
+    background: HSL(252, 100%, 67%);
+    background: linear-gradient(0deg,rgba(120, 87, 255, 1) 0%, rgba(46, 43, 233, 1) 100%);
+}   
+
+.summary {
+    display: grid;
+    align-content: start;
+    gap: 1.5rem;
+    padding: 3.5rem;
+}
+
+/* .results, .summary {
+    padding: 3.5rem;
+} */
+
+.data {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    
+}
+#circle span {
+    display: block;
+    color: white;
+    line-height: 1;
+    font-weight: 800;
+    font-size: 62px;
+}
+
+.rating {
+    margin-top: 1rem;;
+    color: white;
+}
+
+.data[data-item-type="accent-1"] {
+    color: hsl(0, 100%, 67%);
+    background-color: hsla(0, 100%, 67%, 0.1);
+}
+
+.data[data-item-type="accent-2"] {
+    color: hsl(39, 100%, 56%);
+    background-color: hsla(39, 100%, 56%, 0.1);
+}
+
+.data[data-item-type="accent-3"] {
+    color: hsl(166, 100%, 37%);
+    background-color: hsla(166, 100%, 37%, 0.1);
+}
+
+.data[data-item-type="accent-4"] {
+    color: hsl(234, 85%, 45%);
+    background-color: hsla(234, 85%, 45%, 0.1);
+}
+
+.summary-score span {
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+footer {
+    
+}
